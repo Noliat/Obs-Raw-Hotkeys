@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/obs-raw-hotkeysd.dir/link.d "CMakeFiles/obs-raw-hotkeysd.dir/daemon.cpp.o" -o obs-raw-hotkeysd  /usr/lib/libinput.so /usr/lib/libudev.so /usr/lib/libxkbcommon.so

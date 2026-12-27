@@ -1,0 +1,18 @@
+[Unit]
+Description=Atalhos globais liberados para o OBS
+Requires=obs-raw-hotkeys.socket
+
+[Service]
+ExecStart=/usr/local/bin/obs-raw-hotkeysd
+DynamicUser=yes
+SupplementaryGroups=input
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+DevicePolicy=closed
+DeviceAllow=char-input rw
+RestrictAddressFamilies=AF_UNIX AF_NETLINK
+IPAddressDeny=any
+CapabilityBoundingSet=
+Restart=on-failure

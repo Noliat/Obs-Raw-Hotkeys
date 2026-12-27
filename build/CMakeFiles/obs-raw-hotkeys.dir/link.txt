@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -O3 -DNDEBUG -shared -Wl,--dependency-file=CMakeFiles/obs-raw-hotkeys.dir/link.d  -o obs-raw-hotkeys.so "CMakeFiles/obs-raw-hotkeys.dir/plugin.cpp.o"  /usr/lib/libobs.so.30 /usr/lib/libQt6Gui.so.6.12.1 /usr/lib/libGLX.so /usr/lib/libOpenGL.so /usr/lib/libQt6Core.so.6.12.1

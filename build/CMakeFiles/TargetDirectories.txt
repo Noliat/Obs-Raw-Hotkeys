@@ -1,0 +1,4 @@
+/home/inside/Documentos/OBS/obs-raw-hotkeys-v4/obs-raw-hotkeys-v4/build/CMakeFiles/obs-raw-hotkeysd.dir
+/home/inside/Documentos/OBS/obs-raw-hotkeys-v4/obs-raw-hotkeys-v4/build/CMakeFiles/obs-raw-hotkeys.dir
+/home/inside/Documentos/OBS/obs-raw-hotkeys-v4/obs-raw-hotkeys-v4/build/CMakeFiles/edit_cache.dir
+/home/inside/Documentos/OBS/obs-raw-hotkeys-v4/obs-raw-hotkeys-v4/build/CMakeFiles/rebuild_cache.dir
