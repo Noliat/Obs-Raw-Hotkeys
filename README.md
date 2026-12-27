@@ -3,6 +3,8 @@
 Atalhos globais do OBS Studio no Wayland (feito para KDE Plasma no CachyOS), usando os mesmos
 atalhos de **Configurações → Atalhos**, inclusive várias ações na mesma tecla.
 
+- `Projeto original`: https://github.com/codycwiseman/wayland-hotkeys-plus
+
 ## Como funciona
 - `obs-raw-hotkeysd`: serviço isolado que lê teclado e mouse **somente enquanto o OBS está aberto**.
   O systemd o inicia quando o plugin se conecta, e ele encerra quando o OBS fecha.
